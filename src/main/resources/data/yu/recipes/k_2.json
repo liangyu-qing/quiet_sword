@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "yu:yumo_7"
+    }
+  },
+  "result": {
+    "item": "yu:gg_1",
+    "count": 1
+  }
+}

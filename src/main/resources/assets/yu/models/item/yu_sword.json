@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "yu:item/sword",
+    "layer1": "yu:item/layer_1"
+
+  },
+  "loader": "yu:cosmic",
+  "cosmic": {
+    "mask": "yu:item/mask"
+  }
+}

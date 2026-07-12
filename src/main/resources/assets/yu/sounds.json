@@ -1,0 +1,19 @@
+{
+  "box": {
+    "subtitle": "subtitles.box",
+    "sounds": [
+      {
+        "name": "yu:swin-s_-zhi_yin_ni_tai_mei_",
+        "stream": false
+      }
+    ]
+  },
+  "hie": {
+    "sounds": [
+      {
+        "name": "yu:yaoban1",
+        "stream": false
+      }
+    ]
+  }
+}
